@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "model": "opus[1m]",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    }
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "python ~/.claude/statusline.py"
+  },
+  "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "Sending an email or message in my name.",
+      "Deleting files. Archive instead of deleting.",
+      "Overwriting an original. Always save a new version under a new name."
+    ]
+  },
+  "cleanupPeriodDays": 3650
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "model": "opus[1m]",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    }
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "python ~/.claude/statusline.py"
+  },
+  "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "Odeslání e-mailu nebo zprávy mým jménem.",
+      "Mazání souborů. Místo mazání archivovat.",
+      "Přepsání originálu. Nová verze vždy pod novým názvem."
+    ]
+  },
+  "cleanupPeriodDays": 3650
+}

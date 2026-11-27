@@ -1,0 +1,21 @@
+# Keeps secrets and local clutter out of this repo and out of any project
+# that copies these templates. Background: https://euphronic.com/en/vibe-coding/templates/#opravneni
+
+# Secrets: never commit them
+.env
+.env.*
+secrets/
+*.pem
+*.key
+
+# Personal Claude Code settings that stay on your machine
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
