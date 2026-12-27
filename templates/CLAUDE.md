@@ -6,7 +6,7 @@ Explained at https://euphronic.com/en/vibe-coding/templates/#claude-md
 -->
 # Project
 A web calculator for the family budget. I'm the only user.
-I don't code. Explain things simply and without jargon.
+Explain things simply and without jargon.
 
 # Rules
 - Reply in English.

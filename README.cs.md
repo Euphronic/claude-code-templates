@@ -4,7 +4,7 @@ Soubory pro [Claude Code](https://code.claude.com/docs/en/overview), které si m
 
 ## Kdo to píše
 
-Jsem George a neprogramuju. Vlastní weby, automatizace a malé nástroje si stavím s Claude Code, takže já popíšu, co chci, zkontroluju výsledek a rozhodnu, a kód píše agent. Euphronic je moje otevřená laboratoř o AI pro lidi, kteří neprogramují, a nic se tu neprodává. George je pseudonym.
+Jsem George. Vlastní weby, automatizace a malé nástroje si stavím s Claude Code: já popíšu, co chci, zkontroluju výsledek a rozhodnu, a kód píše agent. Euphronic je moje otevřená laboratoř o AI v práci: prompty, nástroje, agenti, AI automatizace a workflow. Návody jsou zdarma a je tu i malý obchod. George je pseudonym.
 
 ## Co tu najdete
 

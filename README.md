@@ -4,7 +4,7 @@ Copy-ready files for [Claude Code](https://code.claude.com/docs/en/overview): a 
 
 ## Who writes this
 
-I'm George, and I can't code. I build my own websites, automations and small tools with Claude Code. I describe what I want, check the result and make the decisions, and the agent writes the code. Euphronic is my open lab about AI for people who don't program, and nothing on it is for sale. George is a pseudonym.
+I'm George. I build my own websites, automations and small tools with Claude Code. I describe what I want, check the result and make the decisions, and the agent writes the code. Euphronic is my open lab about AI at work: prompts, tools, agents, AI automation and workflows. The guides are free, and there is a small shop. George is a pseudonym.
 
 ## What's inside
 

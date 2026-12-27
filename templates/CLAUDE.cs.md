@@ -6,7 +6,7 @@ Vysvětlení: https://euphronic.com/vibe-coding/sablony/#claude-md
 -->
 # Projekt
 Webová kalkulačka rodinného rozpočtu. Používám ji jen já.
-Neprogramuju. Vysvětluj jednoduše a bez žargonu.
+Vysvětluj jednoduše a bez žargonu.
 
 # Pravidla
 - Komunikuj česky.
